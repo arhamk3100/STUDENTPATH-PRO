@@ -1,6 +1,5 @@
-import React, { useState } from 'react';
-import { Wallet, Home, Briefcase, MapPin, Coffee, Tag, GraduationCap, ArrowLeft, Award, Calculator, Globe, DollarSign, Compass, Car, Bike, Utensils, ShoppingBag, Zap, BrainCircuit, Mic } from 'lucide-react';
-
+import { useState } from 'react';
+import { Wallet, Briefcase, MapPin, Tag, GraduationCap, ArrowLeft, Award, Calculator, Globe, DollarSign, Compass, Car, Bike, Utensils, ShoppingBag, Zap } from 'lucide-react';
 export default function App() {
   const [activeTab, setActiveTab] = useState('home'); 
   
